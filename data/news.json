@@ -1,78 +1,11 @@
 {
-  "updated": "2026-12-01T03:37:30.433Z",
-  "source": "Google News RSS",
+  "updated": "2026-05-30T13:00:00Z",
+  "source": "seed",
   "items": [
-    {
-      "title": "Barnes & Noble eyes new San Jose bookstore, months after prior closure - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnNPWWczclJqbHRCWjFTRHAyOTFBMmJPMzVNeHZ3ODVkdHNPOExPMXdTSGlld3c0R3V1VC1Nck1aNGUxcGhicjRVbDdIM29TMTZzX1Vod1ZYcXhXVzBmOEpweFlwWVRuMEEtY2JlVFBPMGlKTm1NQzBFRHVGcjE0aWNud2V1RXEySzZibHo3TjVROUNBZVktdktWdjFBZktWbUN6Sl9jOThtdw?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-11-30"
-    },
-    {
-      "title": "Recent Santa Clara County elections saw high voter turnout - San José Spotlight",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDgtQWVzaHMxcGo5Vy1NM0xCZEE2cTdESGQ4aTdIV3pkNnZsUDM3WnR3eGljdmVSZ21kYmJfM1QtdGtpV0NZRjZBaEhidTk1X05La3lZZWd2SVhaeExwMWR4cHk5SUd4Q0dvTVV4YjE2dnhYaHJfWS1aRkEyMjFDSG1CYmRRX0RiUWx6Y3RiNHVUdw?oc=5",
-      "source": "San José Spotlight",
-      "published": "2026-11-29"
-    },
-    {
-      "title": "San Jose Home Prices Fall 1.6% While Inventory Jumps 54% - Norada Real Estate Investments",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDlWNjJ2QkNBV05VV2NRWGhLbjJBMHVka3J6MmJIVHhqb1FwR3ZSVm5ZS2dFWFdxTElrdnpsSlNBZUM3ZDZlejYycFI1RmVsX1RZRk1DTG02V3pHUnZYV0tEeVhqVE5zdS1ocWNZc1VqUzd2dGRzUTNPb1hrSElmQV85dzFGUTh4bHk1S0o1R0oxSVppZ29CTTlqQjYwSjZiNGNGU1RGU1c0bWhwcHc?oc=5",
-      "source": "Norada Real Estate Investments",
-      "published": "2026-11-28"
-    },
-    {
-      "title": "KeyCrew Media Recognizes David Coe of Coe Real Estate Group as South Bay Real Estate Expert Source - citybuzz -",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1FPb1lYUjJwSTZsQVA3MWZSTGlFb1BBYnJNVjBRNjNOZkJreEJlNGktcmcyVTlfM2hRYWJ1cWhYMlV6eE41MTNSaFFpVkxmR3EwbFEwVFcwenJvRFBIb29iZ052aFc1amdFMEJjbXlmc1FXQXNyOWhWRTZsQl9GbWMtUEdpd1ZTaXlSc3pmLW5FbHQ5dFJaU0dRLTcySGFXNXUwY3JwVzRfS1l2YUdVTXJ1YWUwaE1qVERRMUN0cTk2Yi1BNUE2YUpOTmt3bTQ?oc=5",
-      "source": "citybuzz -",
-      "published": "2026-11-27"
-    },
-    {
-      "title": "KeyCrew Media Taps David Coe as South Bay Real Estate Expert Source - citybuzz -",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWd4NVNrMFNjZTRDTWtaNG0yRUc0VkJzSWtTdERyYVNZbFFsWVg5Q0R1UmxmS0dOLTE2U1lvN1N2bDRNMFl1eTkxMEl1OGtWaFhyNzdhaG1tcERFb2t0cnB5NWltaUFLVG5VeDBiemN0MGE1S2xzMVZOc0NMaGFqVGNIZXpRcGtoYnhLd1ZSUXRjNk1EWDdUVjVsMTZNX0dmM1JjTHRn?oc=5",
-      "source": "citybuzz -",
-      "published": "2026-11-27"
-    },
-    {
-      "title": "LiveStream! Gilmer vs Sunnyvale live Friday Night HS football playoffs 27 Nov, 2026 - Charleston Sun-Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QmpKLVdPX2dvS2lpMERYQ2ZiQVpfdzJQZDVFRjN2N2hIcEtoMkRDM1RSWl9fbjNiTzRNaTFfQmtsUVR3NHdtQnc2cFB2aFAxNGpJcDZn?oc=5",
-      "source": "Charleston Sun-Sentinel",
-      "published": "2026-11-27"
-    },
-    {
-      "title": "Google expands again with purchase of two big Sunnyvale tech buildings - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDRoY0lvS2pidjM4ZGtlQkFqc1VqUXQzcHFnS25NaVExU2cwR0RGbnpzMksxTzhiZU9mMFFleDdIU292RXAxSDVoeF80NGxjaWZ3bTR6RlVBelZITE52cjI0Y1hQclpkMWhzcGEzZFF6a1hNandQSmdqMEZqMnJTTDNnNTl4RFJnelBDeDBUVWROVEtMYnpnWHRUdUdfTW9vbFpsRGg4dHhpTUpKYVRRdg?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "Google Snaps Up Two Sunnyvale Buildings for $47 Million, Fits Into Its Moffett Park Empire - Hoodline",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHFzcUJaSkhQQlUxWmRpTndIRjd2TTRpRHQ1RlZESnBNR2JubW5YUXhJa3I4U3RnSDg0WjVsWjdnTzVIRjZVbjFNME1ZSFBDazBlSGJHaHRCa1ZOLURJRk5uT3lPRUZsaUZhVWQ1blVtSEZoN1lCaVk1RmdOWjVYZmc1OEw0RldqUmRRbUJnQm9HVzRGZTJ6dlctck1LaUg0bkc3X2hBNFBjUmZXV3BlWFRlODdWMkRUN3c?oc=5",
-      "source": "Hoodline",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "AI-fueled housing surge prices out buyers in San Francisco - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVThjUDh1MU9aZGxCd1BwMXRBUEc0WGJySXhDdENRODJzSGRjUjBvYUdtSW9PME80ZWxQUkdSMGw0cGhub252RFRFSVdLQjR6djc0eEg1bHREbDRrQ2FCUlkwUGlHS2xlRG9zVElaMGJhdkFYQ3N3Zzdxb09tWC1UVEpzTC1lejFONXdDeGtUYlXSAZYBQVVfeXFMT0E3WVB4eFh3R3ZOeTJqSkRsa0hZeEF1eTB5Q2NRRDd3aWY3RVZhWXVUUmU3dzRMUUI4R0ZHTE9sTU05cjM1LVpVc2sxN0YxQnUwNlRiRkJNekpFYlFlUGt0c29rZEtfYi1KSWY1MDF4MU9zZGtoZEU3NGd6aFhRRERCejlTdTIyVTdHWUlKU2tkNDlmendR?oc=5",
-      "source": "ABC7 Bay Area",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "Real Estate Data: Latest Bay Area real estate and homes sold by county and price - SFGATE",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFX3I0d1l1SUs3UXB6a3h1LWNyVXdPem1lU3Z3aW1qblBoWDJZVWhZZFdyaXRpVXItQXVDdjhWVHVnLUlPWXE0a2h4LURHZkF3NUtDNmZSYUFGT0h2RXRrSERBczh3QmUzLTB2TTYxZ3VKQkk?oc=5",
-      "source": "SFGATE",
-      "published": "2026-11-23"
-    },
-    {
-      "title": "Mountain View approves row house project instead of condos - San José Spotlight",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlBOeUZUQWNaUm5IY2tERXEwQmFMbXBqYmRpcWZraXY0cGczblgtVjM0Q1lWaC0xZzhkWTJMV0YtbGdqUC1ucmQ3d3pTc0tTNlp3Z001T0lxdEZZVWV2bWlCYkJUNUxWM2NzWW53VTYyS01uRkNDdll2QjJFbnVoNi12cFkwa3lvSnBoWHZRc0NlQQ?oc=5",
-      "source": "San José Spotlight",
-      "published": "2026-11-20"
-    },
-    {
-      "title": "Real Estate, Climate and Wild Parties? Here’s How Anthropic’s IPO Could Affect the Bay Area - KQED",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWtLdXFTQkVaOW5WU0Z0NFEzcnd2c3dkV2FLLUFlOXhGb0lqdHZBcDhUbTFfQmQwdlRMaXd5SDJvOUczbk9ObmNXQ1lZQlRXOV8wZTA3VjZOdmdPSlVadnVGZXFOTEd1bURFSFVZcWRjd3RGOUMxSWxucWFnaXV0dlA1Vk5zQUtwdVczU0toUDdiaVN6ZEk0ZFQyeXpueVV3ZGRvRXFqamhGMC1EaVE?oc=5",
-      "source": "KQED",
-      "published": "2026-11-19"
-    }
+    {"title": "South Bay home prices hold firm as spring buyers compete for limited inventory", "link": "https://news.google.com/search?q=San%20Jose%20housing%20market", "source": "Google News", "published": "2026-05-29", "summary": "Santa Clara County continues to see multiple offers on well-priced homes despite higher mortgage rates, with San Jose and Sunnyvale leading demand."},
+    {"title": "Silicon Valley tech hiring rebound supports Bay Area housing demand", "link": "https://news.google.com/search?q=Silicon%20Valley%20housing", "source": "Google News", "published": "2026-05-28", "summary": "A pickup in tech employment across Mountain View and Santa Clara is bringing more qualified buyers back into the market this season."},
+    {"title": "Mortgage rates hover near 6.75% as markets weigh Fed's next move", "link": "https://news.google.com/search?q=mortgage%20rates", "source": "Google News", "published": "2026-05-28", "summary": "The 30-year fixed remains range-bound, keeping monthly payments elevated but stable for South Bay buyers."},
+    {"title": "Inventory ticks up across Santa Clara County heading into summer", "link": "https://news.google.com/search?q=Santa%20Clara%20County%20inventory", "source": "Google News", "published": "2026-05-27", "summary": "New listings rose month-over-month, giving buyers slightly more choice while days-on-market stayed low for turnkey homes."},
+    {"title": "Condo and townhome demand grows as buyers seek affordability in the South Bay", "link": "https://news.google.com/search?q=Bay%20Area%20condo%20market", "source": "Google News", "published": "2026-05-26", "summary": "First-time buyers are increasingly turning to townhomes and condos in San Jose and Sunnyvale to enter the market."}
   ]
 }
