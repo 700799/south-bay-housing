@@ -1,11 +1,78 @@
 {
-  "updated": "2026-05-30T13:00:00Z",
-  "source": "seed",
+  "updated": "2026-12-03T15:40:39.496Z",
+  "source": "Google News RSS",
   "items": [
-    {"title": "South Bay home prices hold firm as spring buyers compete for limited inventory", "link": "https://news.google.com/search?q=San%20Jose%20housing%20market", "source": "Google News", "published": "2026-05-29", "summary": "Santa Clara County continues to see multiple offers on well-priced homes despite higher mortgage rates, with San Jose and Sunnyvale leading demand."},
-    {"title": "Silicon Valley tech hiring rebound supports Bay Area housing demand", "link": "https://news.google.com/search?q=Silicon%20Valley%20housing", "source": "Google News", "published": "2026-05-28", "summary": "A pickup in tech employment across Mountain View and Santa Clara is bringing more qualified buyers back into the market this season."},
-    {"title": "Mortgage rates hover near 6.75% as markets weigh Fed's next move", "link": "https://news.google.com/search?q=mortgage%20rates", "source": "Google News", "published": "2026-05-28", "summary": "The 30-year fixed remains range-bound, keeping monthly payments elevated but stable for South Bay buyers."},
-    {"title": "Inventory ticks up across Santa Clara County heading into summer", "link": "https://news.google.com/search?q=Santa%20Clara%20County%20inventory", "source": "Google News", "published": "2026-05-27", "summary": "New listings rose month-over-month, giving buyers slightly more choice while days-on-market stayed low for turnkey homes."},
-    {"title": "Condo and townhome demand grows as buyers seek affordability in the South Bay", "link": "https://news.google.com/search?q=Bay%20Area%20condo%20market", "source": "Google News", "published": "2026-05-26", "summary": "First-time buyers are increasingly turning to townhomes and condos in San Jose and Sunnyvale to enter the market."}
+    {
+      "title": "San Jose Spotlight: Santa Clara County Report Shows Increased Property Values - SFGATE",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWk96OF9QUXdiazg0QWpQampDZ0s0WE5wZlpvaGE3c3VBS1ZaOTVJV2V4NkRTZlhsejM5bDRkS3hhOWRlcUxuWXo5dmRSUjJuZWhuNkZTYVFLOUZuRDdab2x6emRBcVpFRU5ZN0NPVXVnU3B5dUtuM0FWWjN4Tkw3U3gzZlR3QWdvQkxaSXRCY184YkFCQnVTZm1FLWcwNy1zOWg4?oc=5",
+      "source": "SFGATE",
+      "published": "2026-10-25"
+    },
+    {
+      "title": "Mountain View (2026) by Mark Davis - For Sale - Artsy",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRTgxeGdaSDZBbnF3M1JsUFNMMldDVGlSblZSRGkzMGYxUDQxZ0V1UlZ1OUJENDYtdmxkQVQ1QkpkczlmTng3UkxRWG1HbmlxMlBxOU02RmNmQlVqdG84SVMtYmE?oc=5",
+      "source": "Artsy",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Investors buy chunk of San Jose shopping center anchored by Sprouts - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS20wUEtwZW1ZaXR5M2tvcnlFZXBJQ3RGSHY0NWd1SGVjQTUxRnhVM1JfbnFacW04MnNJMlVVN1FzZWxLLW5hTVVvUWE0eGtjUGpWUHZtY0I3OTBOU2tPcmUyZ3RQREd0b1lKRXV4YnNGRGR0LXRqclRkd0xpVEZ4R1BMdzBtT3RXMnp3LTc2UkpNS0FqVHpseW9sV2hpeWxvYmY2OE1idWFpNGc4dnc?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "NewMark Merrill Buys East San Jose Retail Center - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmtDSUpxN2kzcFFxM0RjaW12SGtRWW96dHR3TUczaUZ5NWNvT2g0dVJRNS0yRnNfY09ZU3pURmNRaHF5X3JicVlhTU10X2V6dVB2WWRacG9aZmtXZUxaYjJSWVA5Q1JiN0NsUzgxMlFBNTZmMWMydzRaZFh3cmJnSnJlSGVVa2xVOG9xWkR0eElEM0lnQ0ttank1akNDaFRvN2NBWg?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Jan Koum JCC Set for Sunnyvale - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVNudm9QU3R4dDFKdkpMa0dBVlU5Q1JVWjBhbDdmbnVkX3NGdnN6aG9HcW9RN2FlMlhQWXpjaVRhYWREVVNYM3lOZ3V3ekZNY29QaEVJYl96LVV0X3VGS3hlRFJUNk9BU1pfSDRRUDVtcmZUaVlreTZDLTVNRTN0YUI5NS0zYV9IQ3ZoNWVfRVlwa3BKZC04NA?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "New vision emerges for downtown housing tower near San Jose State University - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTFpOHJ6QzRnZ2lERmlOQUdRdnhMaVlINERyVVFIUGt3bjNfeHB1bUc2MXpkMnZheUpCdnN2OXAtNzE5eElIQ3VDM0tEenFUc0t5SXN1Ylo5ZlhqNlVNQnQwUTRkYkNjVkRST3VNWGNKaGZNSDNsZXBXbHRCVlVTVjZ3dUZGMnlXVjhtc0RiYzBHUV9ITWhnaXBDTDhtNmpTSjBrbTRCZ0xNcVNVTV80?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "What are the 10 most expensive homes that sold in Santa Clara County, reported in the week of Oct. 26? - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV2ZNaDFkbkZWbnNRMTFJcmFVckF4WTRLNUtmc01KcGlfN3JOY3Z4VU9TYnJ3NS1xc2FnZGZPSEJaQ0JieVhwaXBQd183OGFkNTdGak1qcGdmMHFEc0tsdDBVQldzNTBsMG1icWRObE1yV0tzXzhid1lqQ0pndUhJRlJsZWlCT0xjS2RPOU5QLXAtaWFoYnliWkRxQmtMcExVOHBGb0J1UEkwd1d6NFUtYTQxaHlpTzd1NXhTcnRESUdDLW85d1Q5dDRTSkctTFRVTDFpSk5JMA?oc=5",
+      "source": "East Bay Times",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Recent Santa Clara County elections saw high voter turnout - San José Spotlight",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDgtQWVzaHMxcGo5Vy1NM0xCZEE2cTdESGQ4aTdIV3pkNnZsUDM3WnR3eGljdmVSZ21kYmJfM1QtdGtpV0NZRjZBaEhidTk1X05La3lZZWd2SVhaeExwMWR4cHk5SUd4Q0dvTVV4YjE2dnhYaHJfWS1aRkEyMjFDSG1CYmRRX0RiUWx6Y3RiNHVUdw?oc=5",
+      "source": "San José Spotlight",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Bike Exchange Moves to Mountain View HQ - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdENLc2FRN2NuVThQSFRZSU04MmtHTnBOZTdIOWs3ajRKNHNqQzNCZ0luTGEyNm5ybXlaX2tINjNmd0JzYmh4SEQ4UnhTVlcwNDU3Nndic256S09rOVFUNUk1THZvQ0dvZGVLX01jRDlqSHJxU1ZZdTVpRDZ3MTlmMkdIQ1k3elYxeWpKdjR2VUJiRjdvMXdyaUJiamYyb2xYaFI1UUpraEFmenN0LUNpOHJJYkk?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-11-26"
+    },
+    {
+      "title": "AI-fueled housing surge prices out buyers in San Francisco - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVThjUDh1MU9aZGxCd1BwMXRBUEc0WGJySXhDdENRODJzSGRjUjBvYUdtSW9PME80ZWxQUkdSMGw0cGhub252RFRFSVdLQjR6djc0eEg1bHREbDRrQ2FCUlkwUGlHS2xlRG9zVElaMGJhdkFYQ3N3Zzdxb09tWC1UVEpzTC1lejFONXdDeGtUYlXSAZYBQVVfeXFMT0E3WVB4eFh3R3ZOeTJqSkRsa0hZeEF1eTB5Q2NRRDd3aWY3RVZhWXVUUmU3dzRMUUI4R0ZHTE9sTU05cjM1LVpVc2sxN0YxQnUwNlRiRkJNekpFYlFlUGt0c29rZEtfYi1KSWY1MDF4MU9zZGtoZEU3NGd6aFhRRERCejlTdTIyVTdHWUlKU2tkNDlmendR?oc=5",
+      "source": "ABC7 Bay Area",
+      "published": "2026-11-23"
+    },
+    {
+      "title": "Mountain View approves row house project instead of condos - San José Spotlight",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlBOeUZUQWNaUm5IY2tERXEwQmFMbXBqYmRpcWZraXY0cGczblgtVjM0Q1lWaC0xZzhkWTJMV0YtbGdqUC1ucmQ3d3pTc0tTNlp3Z001T0lxdEZZVWV2bWlCYkJUNUxWM2NzWW53VTYyS01uRkNDdll2QjJFbnVoNi12cFkwa3lvSnBoWHZRc0NlQQ?oc=5",
+      "source": "San José Spotlight",
+      "published": "2026-11-20"
+    },
+    {
+      "title": "Real Estate, Climate and Wild Parties? Here’s How Anthropic’s IPO Could Affect the Bay Area - KQED",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWtLdXFTQkVaOW5WU0Z0NFEzcnd2c3dkV2FLLUFlOXhGb0lqdHZBcDhUbTFfQmQwdlRMaXd5SDJvOUczbk9ObmNXQ1lZQlRXOV8wZTA3VjZOdmdPSlVadnVGZXFOTEd1bURFSFVZcWRjd3RGOUMxSWxucWFnaXV0dlA1Vk5zQUtwdVczU0toUDdiaVN6ZEk0ZFQyeXpueVV3ZGRvRXFqamhGMC1EaVE?oc=5",
+      "source": "KQED",
+      "published": "2026-11-19"
+    }
   ]
 }
