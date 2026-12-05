@@ -1,78 +1,11 @@
 {
-  "updated": "2026-12-04T21:23:42.683Z",
-  "source": "Google News RSS",
+  "updated": "2026-05-30T13:00:00Z",
+  "source": "seed",
   "items": [
-    {
-      "title": "News | Top industrial leases recognized for South Bay/San Jose - CoStar",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYU9mVGpxS0IzWWFLT3pYZDBaY3hOVnVYajZ6Z1JSM2daOVRjWDBPUEVudkpTdXNWdV82OW5PcFNZbkh3UElwWWpUSk42U3p3Zm1IRnAtUDFtQUdmazMwdjFMWWxFMEpmY0FPZm55b0pGOW5vSWozNlJub2NDdWFESUVzWVZib18yT3hnWmQzcnBSZnVRZ2luaEZXZ0M?oc=5",
-      "source": "CoStar",
-      "published": "2026-11-09"
-    },
-    {
-      "title": "NewMark Merrill Buys East San Jose Retail Center - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmtDSUpxN2kzcFFxM0RjaW12SGtRWW96dHR3TUczaUZ5NWNvT2g0dVJRNS0yRnNfY09ZU3pURmNRaHF5X3JicVlhTU10X2V6dVB2WWRacG9aZmtXZUxaYjJSWVA5Q1JiN0NsUzgxMlFBNTZmMWMydzRaZFh3cmJnSnJlSGVVa2xVOG9xWkR0eElEM0lnQ0ttank1akNDaFRvN2NBWg?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "Jan Koum JCC Set for Sunnyvale - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVNudm9QU3R4dDFKdkpMa0dBVlU5Q1JVWjBhbDdmbnVkX3NGdnN6aG9HcW9RN2FlMlhQWXpjaVRhYWREVVNYM3lOZ3V3ekZNY29QaEVJYl96LVV0X3VGS3hlRFJUNk9BU1pfSDRRUDVtcmZUaVlreTZDLTVNRTN0YUI5NS0zYV9IQ3ZoNWVfRVlwa3BKZC04NA?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "New vision emerges for downtown housing tower near San Jose State University - SiliconValley.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3F4UGoyVTR4aHJTMldUVnRiS0N4NGdQVFlESUxaXzFFTkdOSlBPbDNzcFdobEpTU3JFY2F5WFNYLWhNV1YtZ3hVdTZOdUgwdy1GRGthNXpRd3p3aXRBd2xsNFJJbTRLZVlyZzJZTnFZX2xBREJ6MjBCTUdPaXFONmduZTk0a0pZdnRSOXFtYnhiUUpETnRSamVKMUU2NkFhQkdCWTBucUdvUUF1eVJJUFln0gG3AUFVX3lxTFB0eG1NTm9LRkt1U2NiUjRtRHVoWTZyWEhJQWFKZGMxQmcyR0g2TDFLZkh2aEFCZVpnckJUcnd2OWF0MkpPcmFtWnhaNUktUk52WEVBZVRwNmVscDdhWERCZm1fYzc2QVlXQndQcGxGeFR4QWFITnFLZzFJc0hhNU1xNUhYMmN5UnRTcnZtSjJ0QnF6RWlqQ2dZQkhOUXJzV0ZzdkxEczBDVWJaMzFIMzlZZk03MEZ1Zw?oc=5",
-      "source": "SiliconValley.com",
-      "published": "2026-12-01"
-    },
-    {
-      "title": "Real Estate Data: Latest Bay Area real estate and homes sold by county and price - SFGATE",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFX3I0d1l1SUs3UXB6a3h1LWNyVXdPem1lU3Z3aW1qblBoWDJZVWhZZFdyaXRpVXItQXVDdjhWVHVnLUlPWXE0a2h4LURHZkF3NUtDNmZSYUFGT0h2RXRrSERBczh3QmUzLTB2TTYxZ3VKQkk?oc=5",
-      "source": "SFGATE",
-      "published": "2026-12-01"
-    },
-    {
-      "title": "What are the 10 most expensive homes that sold in Santa Clara County, reported in the week of Oct. 26? - East Bay Times",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV2ZNaDFkbkZWbnNRMTFJcmFVckF4WTRLNUtmc01KcGlfN3JOY3Z4VU9TYnJ3NS1xc2FnZGZPSEJaQ0JieVhwaXBQd183OGFkNTdGak1qcGdmMHFEc0tsdDBVQldzNTBsMG1icWRObE1yV0tzXzhid1lqQ0pndUhJRlJsZWlCT0xjS2RPOU5QLXAtaWFoYnliWkRxQmtMcExVOHBGb0J1UEkwd1d6NFUtYTQxaHlpTzd1NXhTcnRESUdDLW85d1Q5dDRTSkctTFRVTDFpSk5JMA?oc=5",
-      "source": "East Bay Times",
-      "published": "2026-12-01"
-    },
-    {
-      "title": "Building in foreclosed Mountain View tech campus lands religious nonprofit as buyer - SiliconValley.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHQxYzZXTEc0RTJiQnFKN0tYaW0tOU5IWUg4ajNiYUxza0pybWtjWkV5V19aMy1yT2RtbnM1Q2ttcTR0Wm5sVl9qZmI1aDhZV3p0eEhXNW03MlA0Q0l3eHd5UzY1dWk3MHhqX3dINXlHdVF3Zk5aUVpFenFROVluNXdxUVR6NVRvaTVjVmZWVDk5TlY3dkRlNjV3TlVLNVIzX1FDUVhWOUFzWWt2MnBxMGhn0gG3AUFVX3lxTFB3YnE0THNNNDU2SmxSYVFKZ2FwOTlIamJ3UUw0ZjBCV2R6WnB3QWtHNG14Zk43eGV2U29BcmpNSmhuV281SVlMUVItbjVTNjFfZ0lDRUg2ZXphWGNiVS01NGVfU0NNUTRiZmE5OUpmdEJkODBTTEN5MElENlBEVW40TWlnbjR1eGxGemhiSkpqY3lYRmVITWd6ZkpGN2V5UUhlX3NlXzhTYklIYVNSc3EyRld6R0ZLZw?oc=5",
-      "source": "SiliconValley.com",
-      "published": "2026-12-01"
-    },
-    {
-      "title": "Bike Exchange Moves to Mountain View HQ - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdENLc2FRN2NuVThQSFRZSU04MmtHTnBOZTdIOWs3ajRKNHNqQzNCZ0luTGEyNm5ybXlaX2tINjNmd0JzYmh4SEQ4UnhTVlcwNDU3Nndic256S09rOVFUNUk1THZvQ0dvZGVLX01jRDlqSHJxU1ZZdTVpRDZ3MTlmMkdIQ1k3elYxeWpKdjR2VUJiRjdvMXdyaUJiamYyb2xYaFI1UUpraEFmenN0LUNpOHJJYkk?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-11-26"
-    },
-    {
-      "title": "Google expands again with purchase of two big Sunnyvale tech buildings - East Bay Times",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb1gzV0Z2NUo2SzRPN0h2ZWh0N2ZCdDctTWdtT0RIVUN5aHBqQXd5RmNtR1VPVG1KVlQtNzBNQjBNTFhyMWo1T2dBTGpTTTlTLW1kUE9ILVQzN2xiSGNVNVBrVjh2OHUwTTBnMEpCMlVnUk5HOFVEeVI0QkUyM25qUlFkV2dQenFuejE1RWQ1UWQ2Q1RPRWhnWkVpZHphZ3dJeGFlMEdGaXgzTGdTTjVkUjlR?oc=5",
-      "source": "East Bay Times",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "The full duct-sealing bill may be yours in Sunnyvale if you hire outside BayREN’s required contractor network. - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUlY3LUZjODhfeFgzWWRDSDh3YXhxNHBhVkl3dnlCOU5mTWtBQnN0SFhKTERBSXk3WXpVbFRzWG1oN0pyVVlwQ3RLSy1ha3hxY0diM0NrOXRkYl9wcHRKS3RCM3JPRVJkeE10OVVLNlBieFhya2V2SjV1RUY4bEJKT0h0dVR6dlVwc2s4bUYyelhxV2dzNG4wczNfdEk4bVBqU3Y1SUJqV09YM2hFY1VPWmJieGFFYmZPdmtwTWF4VFBCOFpOSHoxdXY3QTBKU3IyR2swcmx4VTVKQlJSWS1LdC1VNVJuSkVvc3lLRUVubEl6WnRxNi1yS3UwcHctODQ3X2NzSw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-11-21"
-    },
-    {
-      "title": "Mountain View approves row house project instead of condos - San José Spotlight",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlBOeUZUQWNaUm5IY2tERXEwQmFMbXBqYmRpcWZraXY0cGczblgtVjM0Q1lWaC0xZzhkWTJMV0YtbGdqUC1ucmQ3d3pTc0tTNlp3Z001T0lxdEZZVWV2bWlCYkJUNUxWM2NzWW53VTYyS01uRkNDdll2QjJFbnVoNi12cFkwa3lvSnBoWHZRc0NlQQ?oc=5",
-      "source": "San José Spotlight",
-      "published": "2026-11-20"
-    },
-    {
-      "title": "Longmont puts $30,000 toward residents’ effort to buy Mountain View Mobile Home Park - Longmont Times-Call",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXNVdkhBdXR3UzI0NFJ2LWctS0lnYUpxeHBlRE5sVEFRb0U4X3pWalkyT3ZlQnlJcVJXbzFKTDQ4ck92YURwZXRuTGk1ck11NGlJSWFrdmRVLTlMOHQyRS1iZUZ5dHk0MldORl9NYnd2WWFEczg0c05sLWgyLTRUSmljM3IxV3hQ?oc=5",
-      "source": "Longmont Times-Call",
-      "published": "2026-11-18"
-    }
+    {"title": "South Bay home prices hold firm as spring buyers compete for limited inventory", "link": "https://news.google.com/search?q=San%20Jose%20housing%20market", "source": "Google News", "published": "2026-05-29", "summary": "Santa Clara County continues to see multiple offers on well-priced homes despite higher mortgage rates, with San Jose and Sunnyvale leading demand."},
+    {"title": "Silicon Valley tech hiring rebound supports Bay Area housing demand", "link": "https://news.google.com/search?q=Silicon%20Valley%20housing", "source": "Google News", "published": "2026-05-28", "summary": "A pickup in tech employment across Mountain View and Santa Clara is bringing more qualified buyers back into the market this season."},
+    {"title": "Mortgage rates hover near 6.75% as markets weigh Fed's next move", "link": "https://news.google.com/search?q=mortgage%20rates", "source": "Google News", "published": "2026-05-28", "summary": "The 30-year fixed remains range-bound, keeping monthly payments elevated but stable for South Bay buyers."},
+    {"title": "Inventory ticks up across Santa Clara County heading into summer", "link": "https://news.google.com/search?q=Santa%20Clara%20County%20inventory", "source": "Google News", "published": "2026-05-27", "summary": "New listings rose month-over-month, giving buyers slightly more choice while days-on-market stayed low for turnkey homes."},
+    {"title": "Condo and townhome demand grows as buyers seek affordability in the South Bay", "link": "https://news.google.com/search?q=Bay%20Area%20condo%20market", "source": "Google News", "published": "2026-05-26", "summary": "First-time buyers are increasingly turning to townhomes and condos in San Jose and Sunnyvale to enter the market."}
   ]
 }
