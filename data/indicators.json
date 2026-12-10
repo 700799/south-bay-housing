@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:56:41.868Z",
+  "updated": "2026-12-10T03:57:56.271Z",
   "source": "FRED",
   "rows": [
     {
@@ -60,11 +60,11 @@
       "good_when": "down",
       "changes": {
         "7d": {
-          "delta": 0.08,
-          "direction": "up"
+          "delta": -0.05,
+          "direction": "down"
         },
         "14d": {
-          "delta": 0.09,
+          "delta": 0.1,
           "direction": "up"
         },
         "30d": {
@@ -72,7 +72,7 @@
           "direction": "up"
         },
         "60d": {
-          "delta": -0.21,
+          "delta": -0.23,
           "direction": "down"
         }
       }
