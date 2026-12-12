@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T06:26:06.287Z",
+  "updated": "2026-12-12T06:23:42.616Z",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Bay Area memorial in Mountain View honors chef Jacky Liang, killed in Brooklyn, New York City subway attack - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmsxMmZVNmR2bXR5MTg4enNxQ2RLVHFKTC1GNlV3NTRwUmFid3RheVRZbVY4SC02QXhjRUhTM2wwMWdHWWdsS0xUenpkYURqOXZtdGhOWXlDVTNJRERZcWJRU19UN1Roalg3RFNGR2lPckc4TFRNZ3k3d1RFaDZUNXpFeWM5YTVfYk5MNjZ4VDk2U1NZdkM0dnZ1VllCZHNsTHdDTy1GZ2ozSURrdEQwX2RlZGM2YkZEbWRSTVBrVVJqOFhEdUFSX3k3S0VLME510gHWAUFVX3lxTFBPNkpPTWxIdTB4QVBtZEpLVVFnQ24wdVZvZGpTbjFTd2lPajJIVlhLU0wtS2VvUjlDMUJhR1RNR0xKS3BWZ1VGZ200d25TTWpDMzc1OUNHbGR1S2QyYVRjQXduNkJQTmRfN0J6b3Fyc2VDTlQ3ZzBJdzB3X1F4TWs3SE9TbTFjWFM0RUxMSE9GZ19CUVY2WkZYX1FKMVVtT1ZNdmRTYVZDREM2RFhrMHNoUWI4RVpfN0E3b1Q2Vmd4YUQ0REVuVm1VYlpaN3FfR1BpSmRmVEE?oc=5",
+      "source": "ABC7 Bay Area",
+      "published": "2026-12-07"
+    },
     {
       "title": "News | Top industrial leases recognized for South Bay/San Jose - CoStar",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYU9mVGpxS0IzWWFLT3pYZDBaY3hOVnVYajZ6Z1JSM2daOVRjWDBPUEVudkpTdXNWdV82OW5PcFNZbkh3UElwWWpUSk42U3p3Zm1IRnAtUDFtQUdmazMwdjFMWWxFMEpmY0FPZm55b0pGOW5vSWozNlJub2NDdWFESUVzWVZib18yT3hnWmQzcnBSZnVRZ2luaEZXZ0M?oc=5",
@@ -9,9 +15,9 @@
       "published": "2026-11-09"
     },
     {
-      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
+      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3JUVHh3elpWTFBVVzVBN182eklBblJRLTR1ZWFFYUZ2ZGdDZk5ZeWNROWFUSDJfNU5KZk9NSjZjSWxldWExTFFyZHFqY1IyS2xhU195Skx6TkxPSHhCb244REtfVmtjR0JheF9CdkFieTR5MlR5LWdJbFN1M1dadHprY0JwUEJ1WWh6UnBDeDNCaEoyZ1huSC1GZFpXby1hZGh0MmR1N3d3Mm4zWk8tLWwxTXY?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-12-10"
     },
     {
@@ -39,40 +45,34 @@
       "published": "2026-12-02"
     },
     {
+      "title": "Barnes & Noble eyes new San Jose bookstore after closing nearby site - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnNPWWczclJqbHRCWjFTRHAyOTFBMmJPMzVNeHZ3ODVkdHNPOExPMXdTSGlld3c0R3V1VC1Nck1aNGUxcGhicjRVbDdIM29TMTZzX1Vod1ZYcXhXVzBmOEpweFlwWVRuMEEtY2JlVFBPMGlKTm1NQzBFRHVGcjE0aWNud2V1RXEySzZibHo3TjVROUNBZVktdktWdjFBZktWbUN6Sl9jOThtdw?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "🛒 Sunnyvale Customer Service Jobs with Multiple $20+/hr Roles - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMktQQVdaRXFzUzZQeHNXekV4WVlPWGJ4Rk1ka3BTTzl6d2pYZjRnTHlkbWQyNzNzVkx6QUxPM1FHZHlCWWpRVm54SGlQUVVEYjBfRWgwOTNvN1d3ZlJYYlZwNHJ0dW5nRzJQV1FoQkRJZS0taWwtaGJfVmZyZ3JJaFp0cjF6ekE2ZXFSUzExdS13ZlR3QlRjUmQyRmhmSmhkNVZNWDRZdXpxYUNsUVl0QjhOZ3hDOVE4YUFQaTBMeXVKbG03MEpteHBubVY?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-11-26"
+    },
+    {
       "title": "Google Snaps Up Two Sunnyvale Buildings for $47 Million, Fits Into Its Moffett Park Empire - Hoodline",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHFzcUJaSkhQQlUxWmRpTndIRjd2TTRpRHQ1RlZESnBNR2JubW5YUXhJa3I4U3RnSDg0WjVsWjdnTzVIRjZVbjFNME1ZSFBDazBlSGJHaHRCa1ZOLURJRk5uT3lPRUZsaUZhVWQ1blVtSEZoN1lCaVk1RmdOWjVYZmc1OEw0RldqUmRRbUJnQm9HVzRGZTJ6dlctck1LaUg0bkc3X2hBNFBjUmZXV3BlWFRlODdWMkRUN3c?oc=5",
       "source": "Hoodline",
       "published": "2026-11-25"
     },
     {
-      "title": "AI-fueled housing surge prices out buyers in San Francisco - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVThjUDh1MU9aZGxCd1BwMXRBUEc0WGJySXhDdENRODJzSGRjUjBvYUdtSW9PME80ZWxQUkdSMGw0cGhub252RFRFSVdLQjR6djc0eEg1bHREbDRrQ2FCUlkwUGlHS2xlRG9zVElaMGJhdkFYQ3N3Zzdxb09tWC1UVEpzTC1lejFONXdDeGtUYlXSAZYBQVVfeXFMT0E3WVB4eFh3R3ZOeTJqSkRsa0hZeEF1eTB5Q2NRRDd3aWY3RVZhWXVUUmU3dzRMUUI4R0ZHTE9sTU05cjM1LVpVc2sxN0YxQnUwNlRiRkJNekpFYlFlUGt0c29rZEtfYi1KSWY1MDF4MU9zZGtoZEU3NGd6aFhRRERCejlTdTIyVTdHWUlKU2tkNDlmendR?oc=5",
-      "source": "ABC7 Bay Area",
-      "published": "2026-11-23"
+      "title": "San Jose apartment complex lands buyer for slightly below-average price - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE91S3FILW9VMFdsdFlfRHZEOXVEZlZlbGdKalNJQWhkajlxNEttbU10bE5RNmVHc0NNbUQ0bHJBSGpWT0NLeW5xcExFcXhwV3JyVnRlTnJ3YTZXeDg5bzhUbml4NDFDbHd2Z05ZNVFLZ2hKS2pNemJFUklSeTVJaGRXUDBUYjlhSE5jdlMxekM4SmN2U281MDVpVEgwMVdEaTFBSkp1Zw?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-11-24"
     },
     {
       "title": "45600 San Antonio Rd, San Jose, CA 95140 [Updated 11/21] - Realtor.com",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONm5DR1FQak5vMkN6YlBJa0xPM3ByLVFsQXZuRE04TVhfNlNWelQ2M3plbnR1WXpHeW9JS1I1WVE2bGtjbUtjbjJfTHFPRUpkUU1uT29VOGhqS3BHQk1TU3hfOHRKaG56Y0R1UXlOYkdvMk80aTZLa0ZPVnJyVUFXTGpxdUVQcWdzVjdnaThnWk5jSmQ5U0o2eDg5clI0Z3d2UnVEYQ?oc=5",
       "source": "Realtor.com",
       "published": "2026-11-21"
-    },
-    {
-      "title": "Mountain View approves row house project instead of condos - San José Spotlight",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlBOeUZUQWNaUm5IY2tERXEwQmFMbXBqYmRpcWZraXY0cGczblgtVjM0Q1lWaC0xZzhkWTJMV0YtbGdqUC1ucmQ3d3pTc0tTNlp3Z001T0lxdEZZVWV2bWlCYkJUNUxWM2NzWW53VTYyS01uRkNDdll2QjJFbnVoNi12cFkwa3lvSnBoWHZRc0NlQQ?oc=5",
-      "source": "San José Spotlight",
-      "published": "2026-11-20"
-    },
-    {
-      "title": "Longmont puts $30,000 toward residents’ effort to buy Mountain View Mobile Home Park - Longmont Times-Call",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXNVdkhBdXR3UzI0NFJ2LWctS0lnYUpxeHBlRE5sVEFRb0U4X3pWalkyT3ZlQnlJcVJXbzFKTDQ4ck92YURwZXRuTGk1ck11NGlJSWFrdmRVLTlMOHQyRS1iZUZ5dHk0MldORl9NYnd2WWFEczg0c05sLWgyLTRUSmljM3IxV3hQ?oc=5",
-      "source": "Longmont Times-Call",
-      "published": "2026-11-18"
-    },
-    {
-      "title": "San Jose apartment complex lands buyer for well over $250 million - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaG9VcG1tUUxrOVYxbGRCQS12dTcyNlVacms3ckFoVjV2Ync2WEtmbmZUMGZpSHU0UjBxXy13QTc4QXltSGtqN0J1ZkxDTjhmUi1oWWctZWY1NnczM2VDVU04TlYzSXc1RzNadjlsR05EYnRUQzZ5VTZ5MDFKVWJ2b1d0TEsxUWVUWmhkN2lLYzgyZmhQZWZaQTJ5Y3NZX01ianNfVS1TektLZw?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-11-17"
     }
   ]
 }
