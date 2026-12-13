@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-12T06:23:42.616Z",
+  "updated": "2026-12-13T05:05:38.904Z",
   "source": "Google News RSS",
   "items": [
-    {
-      "title": "Bay Area memorial in Mountain View honors chef Jacky Liang, killed in Brooklyn, New York City subway attack - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmsxMmZVNmR2bXR5MTg4enNxQ2RLVHFKTC1GNlV3NTRwUmFid3RheVRZbVY4SC02QXhjRUhTM2wwMWdHWWdsS0xUenpkYURqOXZtdGhOWXlDVTNJRERZcWJRU19UN1Roalg3RFNGR2lPckc4TFRNZ3k3d1RFaDZUNXpFeWM5YTVfYk5MNjZ4VDk2U1NZdkM0dnZ1VllCZHNsTHdDTy1GZ2ozSURrdEQwX2RlZGM2YkZEbWRSTVBrVVJqOFhEdUFSX3k3S0VLME510gHWAUFVX3lxTFBPNkpPTWxIdTB4QVBtZEpLVVFnQ24wdVZvZGpTbjFTd2lPajJIVlhLU0wtS2VvUjlDMUJhR1RNR0xKS3BWZ1VGZ200d25TTWpDMzc1OUNHbGR1S2QyYVRjQXduNkJQTmRfN0J6b3Fyc2VDTlQ3ZzBJdzB3X1F4TWs3SE9TbTFjWFM0RUxMSE9GZ19CUVY2WkZYX1FKMVVtT1ZNdmRTYVZDREM2RFhrMHNoUWI4RVpfN0E3b1Q2Vmd4YUQ0REVuVm1VYlpaN3FfR1BpSmRmVEE?oc=5",
-      "source": "ABC7 Bay Area",
-      "published": "2026-12-07"
-    },
     {
       "title": "News | Top industrial leases recognized for South Bay/San Jose - CoStar",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYU9mVGpxS0IzWWFLT3pYZDBaY3hOVnVYajZ6Z1JSM2daOVRjWDBPUEVudkpTdXNWdV82OW5PcFNZbkh3UElwWWpUSk42U3p3Zm1IRnAtUDFtQUdmazMwdjFMWWxFMEpmY0FPZm55b0pGOW5vSWozNlJub2NDdWFESUVzWVZib18yT3hnWmQzcnBSZnVRZ2luaEZXZ0M?oc=5",
@@ -15,9 +9,15 @@
       "published": "2026-11-09"
     },
     {
-      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg",
+      "title": "San Jose Spotlight: Santa Clara County Report Shows Increased Property Values - SFGATE",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWk96OF9QUXdiazg0QWpQampDZ0s0WE5wZlpvaGE3c3VBS1ZaOTVJV2V4NkRTZlhsejM5bDRkS3hhOWRlcUxuWXo5dmRSUjJuZWhuNkZTYVFLOUZuRDdab2x6emRBcVpFRU5ZN0NPVXVnU3B5dUtuM0FWWjN4Tkw3U3gzZlR3QWdvQkxaSXRCY184YkFCQnVTZm1FLWcwNy1zOWg4?oc=5",
+      "source": "SFGATE",
+      "published": "2026-10-25"
+    },
+    {
+      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3JUVHh3elpWTFBVVzVBN182eklBblJRLTR1ZWFFYUZ2ZGdDZk5ZeWNROWFUSDJfNU5KZk9NSjZjSWxldWExTFFyZHFqY1IyS2xhU195Skx6TkxPSHhCb244REtfVmtjR0JheF9CdkFieTR5MlR5LWdJbFN1M1dadHprY0JwUEJ1WWh6UnBDeDNCaEoyZ1huSC1GZFpXby1hZGh0MmR1N3d3Mm4zWk8tLWwxTXY?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-10"
     },
     {
@@ -45,6 +45,12 @@
       "published": "2026-12-02"
     },
     {
+      "title": "New vision emerges for downtown housing tower near San Jose State University - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTFpOHJ6QzRnZ2lERmlOQUdRdnhMaVlINERyVVFIUGt3bjNfeHB1bUc2MXpkMnZheUpCdnN2OXAtNzE5eElIQ3VDM0tEenFUc0t5SXN1Ylo5ZlhqNlVNQnQwUTRkYkNjVkRST3VNWGNKaGZNSDNsZXBXbHRCVlVTVjZ3dUZGMnlXVjhtc0RiYzBHUV9ITWhnaXBDTDhtNmpTSjBrbTRCZ0xNcVNVTV80?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-01"
+    },
+    {
       "title": "Barnes & Noble eyes new San Jose bookstore after closing nearby site - The Mercury News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnNPWWczclJqbHRCWjFTRHAyOTFBMmJPMzVNeHZ3ODVkdHNPOExPMXdTSGlld3c0R3V1VC1Nck1aNGUxcGhicjRVbDdIM29TMTZzX1Vod1ZYcXhXVzBmOEpweFlwWVRuMEEtY2JlVFBPMGlKTm1NQzBFRHVGcjE0aWNud2V1RXEySzZibHo3TjVROUNBZVktdktWdjFBZktWbUN6Sl9jOThtdw?oc=5",
       "source": "The Mercury News",
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE91S3FILW9VMFdsdFlfRHZEOXVEZlZlbGdKalNJQWhkajlxNEttbU10bE5RNmVHc0NNbUQ0bHJBSGpWT0NLeW5xcExFcXhwV3JyVnRlTnJ3YTZXeDg5bzhUbml4NDFDbHd2Z05ZNVFLZ2hKS2pNemJFUklSeTVJaGRXUDBUYjlhSE5jdlMxekM4SmN2U281MDVpVEgwMVdEaTFBSkp1Zw?oc=5",
       "source": "The Mercury News",
       "published": "2026-11-24"
-    },
-    {
-      "title": "45600 San Antonio Rd, San Jose, CA 95140 [Updated 11/21] - Realtor.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONm5DR1FQak5vMkN6YlBJa0xPM3ByLVFsQXZuRE04TVhfNlNWelQ2M3plbnR1WXpHeW9JS1I1WVE2bGtjbUtjbjJfTHFPRUpkUU1uT29VOGhqS3BHQk1TU3hfOHRKaG56Y0R1UXlOYkdvMk80aTZLa0ZPVnJyVUFXTGpxdUVQcWdzVjdnaThnWk5jSmQ5U0o2eDg5clI0Z3d2UnVEYQ?oc=5",
-      "source": "Realtor.com",
-      "published": "2026-11-21"
     }
   ]
 }
