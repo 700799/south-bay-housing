@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:33:30.243Z",
+  "updated": "2026-12-17T18:13:54.262Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -9,9 +9,9 @@
       "published": "2026-11-27"
     },
     {
-      "title": "Construction begins on transformation of former San Jose hardware store into new Sprouts market - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzRvWHhIcjJwa0xKVVJsUmxKUnNid3ZBNnFsbzFQV09hcGZ3U2tNM09vRjlqbGFsY09nOFV5bmNMa2RqNHYwUXB0YkxER0JhMDFRN3R2VHN5WWdKQlFfWS1HODdCV1pBc0IyaEoxdDJOXzh1TzFSVWpwMGE4ZURmQ3JPWmFKcUxGSnNGbERCYjVSSzFUemdHdUYxWDRNWVJNWmNqc0U2RTBWY1lZSUVZ?oc=5",
-      "source": "The Mercury News",
+      "title": "Construction begins on transformation of former San Jose hardware store into new Sprouts market - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzVjNXlvaUpNcEhSTERxclIzZnhycVpLaVZlU2M2Vjh0RVl1UUUwaExwNGR5SmpHQzU2Ykp5QnZaZlVJQkQwNFhveTlaakdrTFkteFVidC1tay1LX2c0RmlHVFM4Wm5rak42VTZvWmdTOVQ2RHFQN0R2UTVnSmpvOWNXT01RVm4yZ1pmZ2RmWHByS2M2OXliVEw2T194NnF3emhISjNoQXdkUkNRTld6Yw?oc=5",
+      "source": "East Bay Times",
       "published": "2026-12-16"
     },
     {
@@ -27,21 +27,27 @@
       "published": "2026-12-14"
     },
     {
-      "title": "Neighbors shocked after 3 found dead in Los Altos home near Mountain View High School - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDg5MHl6d1NZSmhYbzJLSmJVVzI0VnJZaGdScFItQlNKRTRhQjZvdU9PS1R4TTFyTXMxT3ZMN25fcmNXdUlBdnZ6dzFsemVVdjNuTkQybXh4c2RYdzdMRVJjU0drMi13Zl9iWjI1V1lWLWtOMmthNGhnVGR6YjBZTDJ3U3VBbnFY?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-12"
-    },
-    {
       "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3JUVHh3elpWTFBVVzVBN182eklBblJRLTR1ZWFFYUZ2ZGdDZk5ZeWNROWFUSDJfNU5KZk9NSjZjSWxldWExTFFyZHFqY1IyS2xhU195Skx6TkxPSHhCb244REtfVmtjR0JheF9CdkFieTR5MlR5LWdJbFN1M1dadHprY0JwUEJ1WWh6UnBDeDNCaEoyZ1huSC1GZFpXby1hZGh0MmR1N3d3Mm4zWk8tLWwxTXY?oc=5",
       "source": "Bloomberg.com",
       "published": "2026-12-10"
     },
     {
+      "title": "'BAD SANTA' Suspected Santa Clara burglar wearing red trapped in chimney - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSGVRRHM3OTE1NzFIUi1ORWxFNk1iR1NOZGVKRmRvU0dNQWZTbEdDWmk2dzM2WDRYWGw2WHhDX0dZV2RmV1RMVU5YY0hDZkRKRm5rY0NYdjRLVkpHMXZ1dFJtX2dPZ1NGajRDRk4wQkNwQlJ0MHpSZWlRbF81dUNfY0FpNmVuLWg3Z0FUWmgxMTBQdnNqdG16NXlyNWhKQzlRT2NuNHlsdGRSc0xPVFRRZ1RBckx5Nklncmg0bzFtNnJzWFUtUjNVclhTZWRvWkFFdWR2YXlsNTFCUWpLM3BSU3VYSnZfRk91VWRHOE1OckdfZDU1eDhjaDNhOXptSjlEZktJeU5BdV9KMTZDcU1ZMDhrUTJCSHFmV1NKQk1RaHJ6c2x1OWdaVE1ZVWUzLXdjYUpRcFdVN3BpTTVLOHIzbzk5SWl2UQ?oc=5",
+      "source": "East Bay Times",
+      "published": "2026-12-09"
+    },
+    {
       "title": "Last oil wells in Santa Clara County shut down as part of $5 million deal to preserve Sargent Ranch - The Mercury News",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWklpUi12UUtILWNES1VGWENpa2phOHdvLWpPc01ERXJoTlBKeU9kMUhaTVlBZ05iY1N1MXdpSS1jMjZPd3UzbmM1enN0dlZ4YTBqWFAxLU1lcGV3Ni04SjRDUTZWOG1xMXJDaktLMXU5Z3JDTG9CV1ljcjR4ZTE4dzRMLXl3ZWpfS0wzbnZMenRpNmg2MGtDNU5iSXlCRW9YalZvNlk2R1NUb0ZfMVYtZUtTWk1sV05SOHlDbjM2Z1dnbkRfS2w2RGhSZDZJY1FMak5BbXBwX05JUENjQWdMWWJ2MDZ6c1V3NE42Q0JUMA?oc=5",
       "source": "The Mercury News",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Lender seizes tech offices in Mountain View after foreclosure over failed loan - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQlM0X21ndnU3VHhGbjlfQ1Q4SGpVMlBjck1iYlFlVktjdUthRTFVMGZPZzU1M1h4LU13TFh2ZUdQNS1RSUxwQy1TbzlKUjBrU1EyUHZxZ0dodmtrbHZfb194endrZDdIUnpqSzFkRU5jMkhmUmFVY2lMcW1pTU03cEFnVXJrODJxMVo0RUpjaFo4bkZHbHp0d2NKRlM3ZDNPY1NuYkphVUhISERWODE2dUtuSVowOW84eVlOT1F0SEJqWFBiNUdBc2hzSVhFeFZlVWhqT2htM2I1NFhlSi11V1lZMEEtWVEySXVHbnp6VjRhd2hWTjBtb3FKU2pBZFdGQ19uWmJrT1B4ZTBkbVQtUHh5MVJhZl90N2tZekhEMTRxZXNZZHNRU0JJOFRmTkFJX09WMlZjRXBpM0V3NXJsZEY4VlE?oc=5",
+      "source": "East Bay Times",
       "published": "2026-12-09"
     },
     {
@@ -51,15 +57,15 @@
       "published": "2026-12-09"
     },
     {
-      "title": "Tech company moves hundreds of workers to San Jose manufacturing hub - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFZLU0tzNnhUQTdSeXM2YXA2WTFWY1FTd0lsUXpSX0dtZHNnTXdEQW92VElpX1Z1X3JHZ2traWF3VnBhNVpOUGFwTTVQSFllM3IyY2VGQk5wWVZIMjg0YWc5ZDNKMWFza1VvVWRZb3lYYWNRbWkyVTBOYVZjeGVNR1IzYmQ0MVlRdkVzQnlFNDNHNUVPR2ctZU5OXzhoYVJsbXlMVDlWMTEwZw?oc=5",
+      "title": "San Jose tech hub is bought for $150 million-plus by Oakland investors - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZUaEdjclNhVjFfRkNmRGV3OER1OWpDMlktakxxNEh2cEE5NC1jZUxjakF1NnFlYi1XYnUyYUphTjB4Q1JrYW5RdUpVRFpMNGpjbW9RbE12NjJ6WmtxYlBCaXdHMnU4Yng2UWxGMlZlVnVCMlkwaVNqVFBIYW12Y3FXNzdIRldpMU56MjlONGd5aFpUUGxTWWFGTXdKYmdKcjdrOUNzaEFXODA?oc=5",
       "source": "The Mercury News",
-      "published": "2026-12-04"
+      "published": "2026-12-08"
     },
     {
-      "title": "Mountain View resident explores the power of wine, music and making connections - Mountain View Voice",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWlzMGJqMWJJZmtxcHd4OF8tSWZaYk95ekg0MnN3S1JOSEl6TkFvZnFMTS1INF9lUGd3TDFXemQ4dmM3Q2d5NHhnS2VrRVY1MU5iOVlpRTlMUGVhQkdEYmFtTkdEcmNjczdrZ2ExRFhTQVd0bUlGZktJV2NFTlRZOFlMMkxxVEVQazNIaE1oT19MN21fOGtLbFhWWXFpc0dnc094RE5pVE1MZEx5TldNS0pqS25YaEZlMlFKaGIzNk1aa1gwTXpYN3lKUm5pUGxIS3FoeVRCeXM?oc=5",
-      "source": "Mountain View Voice",
+      "title": "Investors buy chunk of San Jose shopping center anchored by Sprouts - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS20wUEtwZW1ZaXR5M2tvcnlFZXBJQ3RGSHY0NWd1SGVjQTUxRnhVM1JfbnFacW04MnNJMlVVN1FzZWxLLW5hTVVvUWE0eGtjUGpWUHZtY0I3OTBOU2tPcmUyZ3RQREd0b1lKRXV4YnNGRGR0LXRqclRkd0xpVEZ4R1BMdzBtT3RXMnp3LTc2UkpNS0FqVHpseW9sV2hpeWxvYmY2OE1idWFpNGc4dnc?oc=5",
+      "source": "The Mercury News",
       "published": "2026-12-02"
     },
     {
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTFpOHJ6QzRnZ2lERmlOQUdRdnhMaVlINERyVVFIUGt3bjNfeHB1bUc2MXpkMnZheUpCdnN2OXAtNzE5eElIQ3VDM0tEenFUc0t5SXN1Ylo5ZlhqNlVNQnQwUTRkYkNjVkRST3VNWGNKaGZNSDNsZXBXbHRCVlVTVjZ3dUZGMnlXVjhtc0RiYzBHUV9ITWhnaXBDTDhtNmpTSjBrbTRCZ0xNcVNVTV80?oc=5",
       "source": "The Mercury News",
       "published": "2026-12-01"
-    },
-    {
-      "title": "Barnes & Noble eyes new San Jose bookstore after closing nearby site - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnNPWWczclJqbHRCWjFTRHAyOTFBMmJPMzVNeHZ3ODVkdHNPOExPMXdTSGlld3c0R3V1VC1Nck1aNGUxcGhicjRVbDdIM29TMTZzX1Vod1ZYcXhXVzBmOEpweFlwWVRuMEEtY2JlVFBPMGlKTm1NQzBFRHVGcjE0aWNud2V1RXEySzZibHo3TjVROUNBZVktdktWdjFBZktWbUN6Sl9jOThtdw?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-11-30"
     }
   ]
 }

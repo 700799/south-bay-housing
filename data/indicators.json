@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-16T21:33:29.399Z",
+  "updated": "2026-12-17T18:13:53.291Z",
   "source": "FRED",
   "rows": [
     {
       "key": "mortgage30",
       "label": "30-Yr Fixed Mortgage",
-      "value": 7.23,
+      "value": 7.15,
       "unit": "%",
       "good_when": "down",
       "changes": {
         "7d": {
-          "delta": 0.02,
-          "direction": "up"
+          "delta": -0.08,
+          "direction": "down"
         },
         "14d": {
-          "delta": 0.02,
-          "direction": "up"
+          "delta": -0.06,
+          "direction": "down"
         },
         "30d": {
-          "delta": 0.05,
+          "delta": 0.04,
           "direction": "up"
         },
         "60d": {
-          "delta": -0.17,
+          "delta": -0.25,
           "direction": "down"
         }
       }
@@ -30,24 +30,24 @@
     {
       "key": "mortgage15",
       "label": "15-Yr Fixed Mortgage",
-      "value": 6.51,
+      "value": 6.55,
       "unit": "%",
       "good_when": "down",
       "changes": {
         "7d": {
-          "delta": 0.01,
+          "delta": 0.04,
           "direction": "up"
         },
         "14d": {
-          "delta": -0.03,
-          "direction": "down"
+          "delta": 0.05,
+          "direction": "up"
         },
         "30d": {
-          "delta": -0.06,
-          "direction": "down"
+          "delta": 0.1,
+          "direction": "up"
         },
         "60d": {
-          "delta": -0.22,
+          "delta": -0.16,
           "direction": "down"
         }
       }
