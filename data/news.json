@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-17T18:13:54.262Z",
+  "updated": "2026-12-18T17:59:30.856Z",
   "source": "Google News RSS",
   "items": [
-    {
-      "title": "Bay Area Black Friday shoppers at Target in Mountain View line up for hours overnight in search of deals and gift cards - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjRvNDJlUjN6aVBxcEFfNVVhX1NtcDd3UGpRbGQ0SEtNSlhPQmQwTGktLVJVSmdhX3owcm42ZlEyNjZUQ2pEcW94M3lNZnlvSTYtSUdPaUVJOFJtUmdsMmxoSDdJXzItZ3R1M2V5bHNOTTc0VklWZ05wR085N0p6RUZhbUc3U3JyYjhsTE52MjVYcE5LbDU4ZndxSVpYcHdoejJOU2RNa0Q0WW9BSGpqTkZ4YVVEQjRUQk04dkpB0gHDAUFVX3lxTFBUd1hJTTZlQ1VrSUJicmhvVGxoTE1LRjgtWXV4U01oQkVWeHpVRURlMVk2dmpDN1RhS1RqZGpHWnA4bmNFU0hBZnU3VC0xM0RmQnNmNXgyak1RM0ZIcDI1WDBHMVpjTXFtYXlxUTRiQkxUTW9sZ0ZOT3V6X3VPekd4M1B6VXBfLVlPOEFvMmk0Sy1pRW0wMXFlOTJsT3k5dzRUbkZOZmpYNEc2eW85eWc4RDFMS0pBZThZWmdGS0FkNnZ4Zw?oc=5",
-      "source": "ABC7 Bay Area",
-      "published": "2026-11-27"
-    },
     {
       "title": "Construction begins on transformation of former San Jose hardware store into new Sprouts market - East Bay Times",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzVjNXlvaUpNcEhSTERxclIzZnhycVpLaVZlU2M2Vjh0RVl1UUUwaExwNGR5SmpHQzU2Ykp5QnZaZlVJQkQwNFhveTlaakdrTFkteFVidC1tay1LX2c0RmlHVFM4Wm5rak42VTZvWmdTOVQ2RHFQN0R2UTVnSmpvOWNXT01RVm4yZ1pmZ2RmWHByS2M2OXliVEw2T194NnF3emhISjNoQXdkUkNRTld6Yw?oc=5",
@@ -21,15 +15,21 @@
       "published": "2026-12-16"
     },
     {
-      "title": "Barracuda Networks eyes shift of HQ from Campbell to San Jose - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm03b0VHUVIzTnhCR1JtTXVxWlU5NkJJS19qdWdJdmt0QnZ2aXdSbHAzUmVOQ0hjYllLUng4YnJtRnRWV2x5V29LSEtqZ280U3BhcEVZZU5FWEVFNWFFdDhRMkxpTzVDcXJOU01jTXNWTm1nd0NpejZ2R05kQllpTE8taXpIdnZER0h5R2hjVi0xaW1ZdDF2MmhIbnp5Y1ZhdEFfalNGNVlDb1gtMGQ2dFlB?oc=5",
+      "title": "Land for Google’s stalled San Jose village generates $6.2 million a year in taxes - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZIYjEyWjFDWVh1QUtmZlhkLU5ieHE3N25JdndUejRvejZJUHd3SWlodXhfZFdlVU5PUGtwdnNkRHNubkxDZ19kTVAtSmRkV0d3VEpOTWFFUTBjRHJNT21HMW1DRXd0dWRKb3otdzh1eGo4WmZxY1VTRFlEM094ZG96Ti0xRUNMeFBTdw?oc=5",
       "source": "The Mercury News",
-      "published": "2026-12-14"
+      "published": "2026-12-13"
     },
     {
-      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
+      "title": "Tech and industrial buildings eyed for fallow San Jose site - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3VJdHRYeDJjQ1o1VzRNZ0tQaDRMM21OcmhESHdGaFJqaTJlNE9WSlRxNHFWcFVOQ254NDJsdGQwWEtnd0ZZZ04ybkRZd1ZvVFBtcXhDSEpsQ1loTHJZQlpBZG1zTmVkXzNtLUo1QmNfZjFoN2pfMzlZdm1RVTBraXFsTGxqN3M2dVBzS01oRk9vc0VFVmdMVWFURXJxWDB3bGgxY3ZfT21uQzZGZUE?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3JUVHh3elpWTFBVVzVBN182eklBblJRLTR1ZWFFYUZ2ZGdDZk5ZeWNROWFUSDJfNU5KZk9NSjZjSWxldWExTFFyZHFqY1IyS2xhU195Skx6TkxPSHhCb244REtfVmtjR0JheF9CdkFieTR5MlR5LWdJbFN1M1dadHprY0JwUEJ1WWh6UnBDeDNCaEoyZ1huSC1GZFpXby1hZGh0MmR1N3d3Mm4zWk8tLWwxTXY?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-12-10"
     },
     {
@@ -46,8 +46,14 @@
     },
     {
       "title": "Lender seizes tech offices in Mountain View after foreclosure over failed loan - East Bay Times",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQlM0X21ndnU3VHhGbjlfQ1Q4SGpVMlBjck1iYlFlVktjdUthRTFVMGZPZzU1M1h4LU13TFh2ZUdQNS1RSUxwQy1TbzlKUjBrU1EyUHZxZ0dodmtrbHZfb194endrZDdIUnpqSzFkRU5jMkhmUmFVY2lMcW1pTU03cEFnVXJrODJxMVo0RUpjaFo4bkZHbHp0d2NKRlM3ZDNPY1NuYkphVUhISERWODE2dUtuSVowOW84eVlOT1F0SEJqWFBiNUdBc2hzSVhFeFZlVWhqT2htM2I1NFhlSi11V1lZMEEtWVEySXVHbnp6VjRhd2hWTjBtb3FKU2pBZFdGQ19uWmJrT1B4ZTBkbVQtUHh5MVJhZl90N2tZekhEMTRxZXNZZHNRU0JJOFRmTkFJX09WMlZjRXBpM0V3NXJsZEY4VlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQMmtQdDVHdGU1R2FpTFhSczRHSXdVVk1zQ2lQbGtiTmJJMDNnN05XcGEyR0I1MDh3V3R3Tm9TS2d0X2s2NnBxdkc2OE9MYmZnOC1qNVprYUNETVlJdDNFazdrYnNRT2RQYi1XS0xXR0Y0UU45SnctQWlkaG05UFVENDhNTXBsekZKOE5mZzBWMVdKUE9PWkZwZndqU0E1OWU0a3pHd3ZjUzF1N0FmZlFZby0yeDRLamNBMld3dUV6N29lb1RFVXhnV2RPUjN1WWprM1BnYjlKekhzWERYMkVMcnlQQVBnbGh6dEdSRFhwbzdUc3BFVFcyRnRuZjZWTkc4aGV3T2JrRWU2YjJKM2hFVnJ4WXFudE4xY2FINkN4Tk9QSlhING9kU1Nqc3VJQ3prd3VUQ21pQ2ljLTJ6eDdSVVZ0X2tDbFBqU2c?oc=5",
       "source": "East Bay Times",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Downtown Sunnyvale to see new retail, office tenants - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzdtcVVZdUl1QWs4ZFRDYWFkZW5qYVFUZFQta1RlVzdjRElrejQ3YTg1R3R0a2ctUWg2UWJxZDVSRjVOcjJsN2NlTUMwVExPeEJlY2otWVlYYWFrNjAyTDZPRFREX3hBR2xITE9pdUVNSE5xRXg0bTFQZU56VG9kbjlBWlhzN2tsdWw0Z2dYM181WE1uTVE?oc=5",
+      "source": "The Mercury News",
       "published": "2026-12-09"
     },
     {
@@ -61,12 +67,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZUaEdjclNhVjFfRkNmRGV3OER1OWpDMlktakxxNEh2cEE5NC1jZUxjakF1NnFlYi1XYnUyYUphTjB4Q1JrYW5RdUpVRFpMNGpjbW9RbE12NjJ6WmtxYlBCaXdHMnU4Yng2UWxGMlZlVnVCMlkwaVNqVFBIYW12Y3FXNzdIRldpMU56MjlONGd5aFpUUGxTWWFGTXdKYmdKcjdrOUNzaEFXODA?oc=5",
       "source": "The Mercury News",
       "published": "2026-12-08"
-    },
-    {
-      "title": "Investors buy chunk of San Jose shopping center anchored by Sprouts - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS20wUEtwZW1ZaXR5M2tvcnlFZXBJQ3RGSHY0NWd1SGVjQTUxRnhVM1JfbnFacW04MnNJMlVVN1FzZWxLLW5hTVVvUWE0eGtjUGpWUHZtY0I3OTBOU2tPcmUyZ3RQREd0b1lKRXV4YnNGRGR0LXRqclRkd0xpVEZ4R1BMdzBtT3RXMnp3LTc2UkpNS0FqVHpseW9sV2hpeWxvYmY2OE1idWFpNGc4dnc?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-02"
     },
     {
       "title": "New vision emerges for downtown housing tower near San Jose State University - The Mercury News",
