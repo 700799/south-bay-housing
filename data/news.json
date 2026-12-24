@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:29:05.259Z",
+  "updated": "2026-12-24T19:25:45.796Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -7,12 +7,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGRKSXV4TGZxanpXbVFNZ3NnN1ZmMEREYjFjRldhWTVXSThXaUdtd1NPSm8tMTdyQWthMWFYR1lEOEhWQkRlZ1BJbC1hdnJzNHJYRDJjT0RKNkJlaWJaUVhjT0VUcFRxbWNGcHBXOUNmVTlZOExXUk9FX3Bwb1d2VjlpWTRlVmNiVTlYZEEzSl85Y01sVHZSem14eHhNT0VhS29jUVJoa0NhYkdYRkg4?oc=5",
       "source": "The Mercury News",
       "published": "2026-11-18"
-    },
-    {
-      "title": "Lam Research buys San Jose office buildings in deal that could provide economic boost for city - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGxMYlZqcDkwTVduMmRpcVVoMVNLV0FXdS11cy1XMU5GMFJqaHkyanBBNUM3MDZTMVZzbG92LXdhc21feEVkUmg1TGRwSTJrRDNwOXpWbWdaQUo4UlZJNnlibDQ1d2RHVUctbVIxNXZZT1Ftdy1CcnBqY2lRcjlCMmFwbTZiOWpsc1ZvVUtGenhxcmQ1SWRTdWp4OEZWbkdxNFFNR0ZxT0RTRERESGptYw?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-23"
     },
     {
       "title": "Former Orchard Supply site in East San Jose bought by real estate group - The Mercury News",
@@ -27,15 +21,9 @@
       "published": "2026-12-22"
     },
     {
-      "title": "Nvidia-leased San Jose data center bought for nearly $67 million - SiliconValley.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzdNN1pkaDc0M1luNTBMeGN3cGxBTUpoRWdsakJ0dWc0YzNDWUZUMENsQlR0dTEtLVdhREhvdHNTWDVJY0VVTUp6VXEzdXJFZ2ZoT19nNlNhR1gtRXkwcmEzSXE2ZHJ1QkJMRnFUblZBbldhSUFlT3BnLXhGTi1Ja01YQnN2eTdhSExiLVlOZnBWampJSE8yZTVxaFZPU0M5UUo0S2dKVjBEeEtUcG1r0gG0AUFVX3lxTFBESzRnbXZOQzhnS19MYzBRZm9yWUZlRnJpcTZ4eU44YndaT1U3ZkZsN0RJWlV6b1VDZnp6OHpZaFVRVFFXNUlFYjY5dnMwQktBU25WRVlOZWduakZyd0ppOU5XSDVwZEkyRk5BbVpUUnE2bkFJTFI3NUpjTHV5WDQ1SERyRWVxMldyeVVfanpVX09qdTRBaVBuekR2V2ozUkpJY1JpeXZza1BZVVhGMjFmcVFEbg?oc=5",
-      "source": "SiliconValley.com",
-      "published": "2026-12-21"
-    },
-    {
-      "title": "Group led by media mogul buys South Bay sites tied to soccer team deal - Times-Standard",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzBVbHJHc3N6aFpGcndyUTVYUzQ1UGNURVdTQ1JaWkJRZzItSEdHUDBSWmlGSlVfREN5RVN2Y0pKMWFEN3JFNVgxXzc1SnVUWHNiQktpWi1WVXltY3JFWmhGWkN6VnJhR0hvYXMxTzMzcVlGd3VSUHV4QUhDc0hZT2x3d3YzV3gwS2FTTzVQd2hnemNRQ1dDZkZiSmNvYzFIVDJBNUkyOEpBaUNsSzhqdTNn?oc=5",
-      "source": "Times-Standard",
+      "title": "Group led by media mogul buys South Bay sites tied to soccer team deal - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXlET0ozWkw0OEd4UTlCR1podF9lSmxhNFBYcUpDTVB3V0pEcGktR2I3VnN5Tmdpc3VWQTRqY2NSQ1BjbVNYU0hhdFVoREgySFZwdVVJc1RJRktLWTZqN1BvZ1FYamxSZklhdUZDMnhyUVZDTFJJdjA0dGJNc1ZnMjJ0U005em02UFZGMTRIUTZ2S2l4cERkanktazFxSWdhYWNVbTI2LWVsTVVuT2c?oc=5",
+      "source": "The Mercury News",
       "published": "2026-12-18"
     },
     {
@@ -43,12 +31,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzRvWHhIcjJwa0xKVVJsUmxKUnNid3ZBNnFsbzFQV09hcGZ3U2tNM09vRjlqbGFsY09nOFV5bmNMa2RqNHYwUXB0YkxER0JhMDFRN3R2VHN5WWdKQlFfWS1HODdCV1pBc0IyaEoxdDJOXzh1TzFSVWpwMGE4ZURmQ3JPWmFKcUxGSnNGbERCYjVSSzFUemdHdUYxWDRNWVJNWmNqc0U2RTBWY1lZSUVZ?oc=5",
       "source": "The Mercury News",
       "published": "2026-12-16"
-    },
-    {
-      "title": "Barracuda Networks eyes shift of HQ from Campbell to San Jose - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm03b0VHUVIzTnhCR1JtTXVxWlU5NkJJS19qdWdJdmt0QnZ2aXdSbHAzUmVOQ0hjYllLUng4YnJtRnRWV2x5V29LSEtqZ280U3BhcEVZZU5FWEVFNWFFdDhRMkxpTzVDcXJOU01jTXNWTm1nd0NpejZ2R05kQllpTE8taXpIdnZER0h5R2hjVi0xaW1ZdDF2MmhIbnp5Y1ZhdEFfalNGNVlDb1gtMGQ2dFlB?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-14"
     },
     {
       "title": "Mountain View adopts homeownership strategy targeting 80% to 150% of area median income - Citizen Portal AI",
@@ -63,9 +45,9 @@
       "published": "2026-12-13"
     },
     {
-      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg",
+      "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3JUVHh3elpWTFBVVzVBN182eklBblJRLTR1ZWFFYUZ2ZGdDZk5ZeWNROWFUSDJfNU5KZk9NSjZjSWxldWExTFFyZHFqY1IyS2xhU195Skx6TkxPSHhCb244REtfVmtjR0JheF9CdkFieTR5MlR5LWdJbFN1M1dadHprY0JwUEJ1WWh6UnBDeDNCaEoyZ1huSC1GZFpXby1hZGh0MmR1N3d3Mm4zWk8tLWwxTXY?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-10"
     },
     {
@@ -73,6 +55,24 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWklpUi12UUtILWNES1VGWENpa2phOHdvLWpPc01ERXJoTlBKeU9kMUhaTVlBZ05iY1N1MXdpSS1jMjZPd3UzbmM1enN0dlZ4YTBqWFAxLU1lcGV3Ni04SjRDUTZWOG1xMXJDaktLMXU5Z3JDTG9CV1ljcjR4ZTE4dzRMLXl3ZWpfS0wzbnZMenRpNmg2MGtDNU5iSXlCRW9YalZvNlk2R1NUb0ZfMVYtZUtTWk1sV05SOHlDbjM2Z1dnbkRfS2w2RGhSZDZJY1FMak5BbXBwX05JUENjQWdMWWJ2MDZ6c1V3NE42Q0JUMA?oc=5",
       "source": "The Mercury News",
       "published": "2026-12-09"
+    },
+    {
+      "title": "Plans emerge for new credit union branch and retail site in San Jose - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZG1OMnhxMWw5RFcyRVR0dUUzSmxncHM0c2tXb3BXVzJHaFVzMnM5VjgwbnJ3M0FOdGwyQTA2WURWRFhBb09oZUpNN1oyR252TktrbjJKaVJSRUlRbjBZRkdfMEF3MlhIYTdRRjh1RHIwb2YyN0RnbDE3YkpocktzRndrUWJLeVVyQ2JyalFXSkJKeDRNSmJfRllwclFSWGctOFN4OE1MNlB1TW8?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Tech company moves hundreds of workers to San Jose manufacturing hub - SiliconValley.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0Zpa09MUlhmN19XNjI0eDZ0eFZreWFHbEVlb2p3UW54VElfdE5CeFJkNUlZV3gxbnhZNzhBcHFhV2h6ZURsa2J1YUpzaVM3aGtHTmFQb3pyT2NfdzFoaDNnWkJFRklySDFHRS1zOFFCZktUSHNjX0JlUTZFdmRkb0hybHBXX0puX3g5TXVSY3U3bmxEWVhQSnlENHA3N3I3eE80bG1HdEZ1VTlx0gGyAUFVX3lxTE10WFhrVGVfakhBcnlhbi1jcFE4Mm42YUNzZUZiMEhVN3ZaUkIxSmctRkZEUzlMcnR5UU1BaFdPYjE4Tl83TllLTUd1Wjk5ZzRrRFl0M2QtNDNoMmM2TG9PcGpKR3NxTEk0R3BpbVZOYnlTWTRJckNkMFA4MDc2VEdNSTBqeDhuLUZ0Qkh6MHhVUnNuSU9GSW1sT1RSRTVxOS1nRERCRUJZWlRWSlkzYk5nOWc?oc=5",
+      "source": "SiliconValley.com",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "New vision emerges for downtown housing tower near San Jose State University - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTFpOHJ6QzRnZ2lERmlOQUdRdnhMaVlINERyVVFIUGt3bjNfeHB1bUc2MXpkMnZheUpCdnN2OXAtNzE5eElIQ3VDM0tEenFUc0t5SXN1Ylo5ZlhqNlVNQnQwUTRkYkNjVkRST3VNWGNKaGZNSDNsZXBXbHRCVlVTVjZ3dUZGMnlXVjhtc0RiYzBHUV9ITWhnaXBDTDhtNmpTSjBrbTRCZ0xNcVNVTV80?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-01"
     }
   ]
 }
