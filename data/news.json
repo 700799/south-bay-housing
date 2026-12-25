@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-24T19:25:45.796Z",
+  "updated": "2026-12-25T19:13:27.583Z",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Qualcomm trims South Bay jobs as pace of Bay Area tech layoffs slows - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGRKSXV4TGZxanpXbVFNZ3NnN1ZmMEREYjFjRldhWTVXSThXaUdtd1NPSm8tMTdyQWthMWFYR1lEOEhWQkRlZ1BJbC1hdnJzNHJYRDJjT0RKNkJlaWJaUVhjT0VUcFRxbWNGcHBXOUNmVTlZOExXUk9FX3Bwb1d2VjlpWTRlVmNiVTlYZEEzSl85Y01sVHZSem14eHhNT0VhS29jUVJoa0NhYkdYRkg4?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-11-18"
+      "title": "Bay Area Black Friday shoppers at Target in Mountain View line up for hours overnight in search of deals and gift cards - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjRvNDJlUjN6aVBxcEFfNVVhX1NtcDd3UGpRbGQ0SEtNSlhPQmQwTGktLVJVSmdhX3owcm42ZlEyNjZUQ2pEcW94M3lNZnlvSTYtSUdPaUVJOFJtUmdsMmxoSDdJXzItZ3R1M2V5bHNOTTc0VklWZ05wR085N0p6RUZhbUc3U3JyYjhsTE52MjVYcE5LbDU4ZndxSVpYcHdoejJOU2RNa0Q0WW9BSGpqTkZ4YVVEQjRUQk04dkpB0gHDAUFVX3lxTFBUd1hJTTZlQ1VrSUJicmhvVGxoTE1LRjgtWXV4U01oQkVWeHpVRURlMVk2dmpDN1RhS1RqZGpHWnA4bmNFU0hBZnU3VC0xM0RmQnNmNXgyak1RM0ZIcDI1WDBHMVpjTXFtYXlxUTRiQkxUTW9sZ0ZOT3V6X3VPekd4M1B6VXBfLVlPOEFvMmk0Sy1pRW0wMXFlOTJsT3k5dzRUbkZOZmpYNEc2eW85eWc4RDFMS0pBZThZWmdGS0FkNnZ4Zw?oc=5",
+      "source": "ABC7 Bay Area",
+      "published": "2026-11-27"
+    },
+    {
+      "title": "Mountain View (2015) by Xie Aige 谢艾格 - For Sale - Artsy",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TEVBWGNzSXdyWmlTN2ZiV3lCX3NVT3h4RXVLTWlGcmpTcU1sNzdwWjNKYVhqbHNVbHBkN0UzRE5md2ZxR051dXN3QU5jdkI0OE5UV01pYXhfVGQ3c2lzZ1ZrUnpSQnhmYXNfRkdybw?oc=5",
+      "source": "Artsy",
+      "published": "2026-12-25"
+    },
+    {
+      "title": "Cyrus Development snags former Orchard Supply site in San Jose for $4.3M - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHBvYXV6VTRORGE2dmtGRFdWd2V3R2dzdHVCRVVoSTlpcjh0Y3ZGOUF0WmNWdzdVUTFNclNlMDc3R3dfY3JTcjZDM0d2Y1ZmZWxGWTdvWlNpTmk0LTVMSXBfQ2pRTGwxcTFMWEJzYVUzV1BvY3VFcF90eHRIaHBNTURlT2UwT2pwSDBjXzRIWWRoSk1SeGhDNkZNNGp3R1VNZ3VGVw?oc=5",
+      "source": "The Real Deal",
+      "published": "2026-12-24"
+    },
+    {
+      "title": "💻 Sunnyvale IT Hiring Now: Multiple High-Paying Tech Roles - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYndBYnI5enA0cW5MRUtQX0Voc2N6d1kyUG04VDVTOW10b2VzTEFVVFRBYlBfNmVIcXMwdXBIVVNYYzZpVmI2eDhadU9lUzB3akdhblJxWURYeWdDS2ZXUTRlenRCUUo1Sm1VRlNUNFowNGFDRWpWYW91ZXVDUkRCYkdlY1IySHlPYWFKODEwazkwOHRkRG5VODZqVHhwQ3JsenhHYXUtVWJaQk5kR3c5NzNwaG1mMDZ0RllGdlB2ZUNrTVRfeEJpQ3BR?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-24"
     },
     {
       "title": "Former Orchard Supply site in East San Jose bought by real estate group - The Mercury News",
@@ -33,16 +51,16 @@
       "published": "2026-12-16"
     },
     {
+      "title": "Barracuda Networks eyes shift of HQ from Campbell to San Jose - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm03b0VHUVIzTnhCR1JtTXVxWlU5NkJJS19qdWdJdmt0QnZ2aXdSbHAzUmVOQ0hjYllLUng4YnJtRnRWV2x5V29LSEtqZ280U3BhcEVZZU5FWEVFNWFFdDhRMkxpTzVDcXJOU01jTXNWTm1nd0NpejZ2R05kQllpTE8taXpIdnZER0h5R2hjVi0xaW1ZdDF2MmhIbnp5Y1ZhdEFfalNGNVlDb1gtMGQ2dFlB?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-14"
+    },
+    {
       "title": "Mountain View adopts homeownership strategy targeting 80% to 150% of area median income - Citizen Portal AI",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOei1rdDBlX0pJUWVSMnM2VlJYbjN5bFV2bHdsaEVvYVM0TjhFMWVlUEExSlM3aUEzWF90TEh2YU8zRzJTc1F2azYxMGVFeTNEQkNTZTZ1czN3alN3emt5ZGtOeWpiWUQzYXZTTnl0UFRYTUhnaWxOMHFrcHJVRU5tTE9zR25mWC11MEowNC1qdVV3VnJyY05wcE5BYjZXU0wzODViUXZRdkVreWJjLVNKQzhoZFNQeG43SGVWcGZfcDZJMVFWUF96cEU1akR2U3NxRXNBQnFpM1R3ZWNjbVdiSV9YZ2NfYkRMaW5EdXN3ZkprYXg1T1Q0eDgtRVVyRzU1X2c?oc=5",
       "source": "Citizen Portal AI",
       "published": "2026-12-14"
-    },
-    {
-      "title": "Sunnyvale Residences - 99.co",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wREwzTzVGS1Zoa1NnejAxNzJMX1FyT2RqMU1BQm1nUF9GcFJfTEJTVFVUX3g3dTFKSWIteU9Dazg0NTlOMENReVU4MUwtM015T2ZFRjZzVW90clBKY1VWQ19iZ0o5Vk5WMVdyaUYzTmdRLVdn?oc=5",
-      "source": "99.co",
-      "published": "2026-12-13"
     },
     {
       "title": "Silicon Valley’s Epicenter Misses Out on AI Real Estate Boom - Bloomberg.com",
@@ -51,28 +69,10 @@
       "published": "2026-12-10"
     },
     {
-      "title": "Last oil wells in Santa Clara County shut down as part of $5 million deal to preserve Sargent Ranch - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWklpUi12UUtILWNES1VGWENpa2phOHdvLWpPc01ERXJoTlBKeU9kMUhaTVlBZ05iY1N1MXdpSS1jMjZPd3UzbmM1enN0dlZ4YTBqWFAxLU1lcGV3Ni04SjRDUTZWOG1xMXJDaktLMXU5Z3JDTG9CV1ljcjR4ZTE4dzRMLXl3ZWpfS0wzbnZMenRpNmg2MGtDNU5iSXlCRW9YalZvNlk2R1NUb0ZfMVYtZUtTWk1sV05SOHlDbjM2Z1dnbkRfS2w2RGhSZDZJY1FMak5BbXBwX05JUENjQWdMWWJ2MDZ6c1V3NE42Q0JUMA?oc=5",
-      "source": "The Mercury News",
+      "title": "Real Estate Data: Latest Bay Area real estate and homes sold by county and price - SFGATE",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFX3I0d1l1SUs3UXB6a3h1LWNyVXdPem1lU3Z3aW1qblBoWDJZVWhZZFdyaXRpVXItQXVDdjhWVHVnLUlPWXE0a2h4LURHZkF3NUtDNmZSYUFGT0h2RXRrSERBczh3QmUzLTB2TTYxZ3VKQkk?oc=5",
+      "source": "SFGATE",
       "published": "2026-12-09"
-    },
-    {
-      "title": "Plans emerge for new credit union branch and retail site in San Jose - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZG1OMnhxMWw5RFcyRVR0dUUzSmxncHM0c2tXb3BXVzJHaFVzMnM5VjgwbnJ3M0FOdGwyQTA2WURWRFhBb09oZUpNN1oyR252TktrbjJKaVJSRUlRbjBZRkdfMEF3MlhIYTdRRjh1RHIwb2YyN0RnbDE3YkpocktzRndrUWJLeVVyQ2JyalFXSkJKeDRNSmJfRllwclFSWGctOFN4OE1MNlB1TW8?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Tech company moves hundreds of workers to San Jose manufacturing hub - SiliconValley.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0Zpa09MUlhmN19XNjI0eDZ0eFZreWFHbEVlb2p3UW54VElfdE5CeFJkNUlZV3gxbnhZNzhBcHFhV2h6ZURsa2J1YUpzaVM3aGtHTmFQb3pyT2NfdzFoaDNnWkJFRklySDFHRS1zOFFCZktUSHNjX0JlUTZFdmRkb0hybHBXX0puX3g5TXVSY3U3bmxEWVhQSnlENHA3N3I3eE80bG1HdEZ1VTlx0gGyAUFVX3lxTE10WFhrVGVfakhBcnlhbi1jcFE4Mm42YUNzZUZiMEhVN3ZaUkIxSmctRkZEUzlMcnR5UU1BaFdPYjE4Tl83TllLTUd1Wjk5ZzRrRFl0M2QtNDNoMmM2TG9PcGpKR3NxTEk0R3BpbVZOYnlTWTRJckNkMFA4MDc2VEdNSTBqeDhuLUZ0Qkh6MHhVUnNuSU9GSW1sT1RSRTVxOS1nRERCRUJZWlRWSlkzYk5nOWc?oc=5",
-      "source": "SiliconValley.com",
-      "published": "2026-12-04"
-    },
-    {
-      "title": "New vision emerges for downtown housing tower near San Jose State University - The Mercury News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTFpOHJ6QzRnZ2lERmlOQUdRdnhMaVlINERyVVFIUGt3bjNfeHB1bUc2MXpkMnZheUpCdnN2OXAtNzE5eElIQ3VDM0tEenFUc0t5SXN1Ylo5ZlhqNlVNQnQwUTRkYkNjVkRST3VNWGNKaGZNSDNsZXBXbHRCVlVTVjZ3dUZGMnlXVjhtc0RiYzBHUV9ITWhnaXBDTDhtNmpTSjBrbTRCZ0xNcVNVTV80?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-01"
     }
   ]
 }
