@@ -1,11 +1,78 @@
 {
-  "updated": "2026-05-30T13:00:00Z",
-  "source": "seed",
+  "updated": "2027-01-01T20:41:39.742Z",
+  "source": "Google News RSS",
   "items": [
-    {"title": "South Bay home prices hold firm as spring buyers compete for limited inventory", "link": "https://news.google.com/search?q=San%20Jose%20housing%20market", "source": "Google News", "published": "2026-05-29", "summary": "Santa Clara County continues to see multiple offers on well-priced homes despite higher mortgage rates, with San Jose and Sunnyvale leading demand."},
-    {"title": "Silicon Valley tech hiring rebound supports Bay Area housing demand", "link": "https://news.google.com/search?q=Silicon%20Valley%20housing", "source": "Google News", "published": "2026-05-28", "summary": "A pickup in tech employment across Mountain View and Santa Clara is bringing more qualified buyers back into the market this season."},
-    {"title": "Mortgage rates hover near 6.75% as markets weigh Fed's next move", "link": "https://news.google.com/search?q=mortgage%20rates", "source": "Google News", "published": "2026-05-28", "summary": "The 30-year fixed remains range-bound, keeping monthly payments elevated but stable for South Bay buyers."},
-    {"title": "Inventory ticks up across Santa Clara County heading into summer", "link": "https://news.google.com/search?q=Santa%20Clara%20County%20inventory", "source": "Google News", "published": "2026-05-27", "summary": "New listings rose month-over-month, giving buyers slightly more choice while days-on-market stayed low for turnkey homes."},
-    {"title": "Condo and townhome demand grows as buyers seek affordability in the South Bay", "link": "https://news.google.com/search?q=Bay%20Area%20condo%20market", "source": "Google News", "published": "2026-05-26", "summary": "First-time buyers are increasingly turning to townhomes and condos in San Jose and Sunnyvale to enter the market."}
+    {
+      "title": "Bay Area Black Friday shoppers at Target in Mountain View line up for hours overnight in search of deals and gift cards - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjRvNDJlUjN6aVBxcEFfNVVhX1NtcDd3UGpRbGQ0SEtNSlhPQmQwTGktLVJVSmdhX3owcm42ZlEyNjZUQ2pEcW94M3lNZnlvSTYtSUdPaUVJOFJtUmdsMmxoSDdJXzItZ3R1M2V5bHNOTTc0VklWZ05wR085N0p6RUZhbUc3U3JyYjhsTE52MjVYcE5LbDU4ZndxSVpYcHdoejJOU2RNa0Q0WW9BSGpqTkZ4YVVEQjRUQk04dkpB0gHDAUFVX3lxTFBUd1hJTTZlQ1VrSUJicmhvVGxoTE1LRjgtWXV4U01oQkVWeHpVRURlMVk2dmpDN1RhS1RqZGpHWnA4bmNFU0hBZnU3VC0xM0RmQnNmNXgyak1RM0ZIcDI1WDBHMVpjTXFtYXlxUTRiQkxUTW9sZ0ZOT3V6X3VPekd4M1B6VXBfLVlPOEFvMmk0Sy1pRW0wMXFlOTJsT3k5dzRUbkZOZmpYNEc2eW85eWc4RDFMS0pBZThZWmdGS0FkNnZ4Zw?oc=5",
+      "source": "ABC7 Bay Area",
+      "published": "2026-11-27"
+    },
+    {
+      "title": "MG Properties Buys Patina at Midtown in San Jose for $121.5M - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWJjdnFrVEloa3NRTkVQX3d3YzJ2SHlidC1YWExHQzNjRDdycGlEUlZPWXg1VmdQZ0JGb1dYNVlTQXdUNm96OTA2UjNNT2U2R25zR2ZyWXZNQlBabHpsdUxEM1pud3NiQlJqdWNsTkk4UDdhTDd1QUpaX2hoREk4bnJyaksyclF1b2Y4dmVyQVpyQmtQZkhYREhib3JwQVJLeXVrUEFVTEpOanc?oc=5",
+      "source": "Hoodline",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "San Jose apartment complex lands buyer in deal that shows rising value - SiliconValley.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUsyaVhGaGU3ZWwyNmFxYVpRaDI0NWRZcDQ4RlJrSnltSHZ3RzNUdDlkU3oway1pZFFFcS1xR1hpT1VLblJkRDR1c0RPLVFWVVNTR3U0Y1d1OXN6N2pBSHZkem10dGFXTU5tTDYtd1dGSFhra21DeGRfcW9IclNXN3hucUdXSm9mRVpHMFlRZkNfVjJzN0JXaGtOS2d5RzIweHM2VGtCaVdXcHJoYzl4VHFUYnTSAboBQVVfeXFMTlFMc2pHTkgwbTF2VEJmRy1UN1QxMzk4VnQyc29NU2tYLVhBcEZvUkxRRDBpdXFRZ09XY09HSnk3bHk0akxOdk42cDJ1TTMtTXZxRlYzQW9QcnRTajZaby1xTUJlbEF6R29WRFoyQ0MyYTg2ekdBMHdKRnFrZzg3OUJpLU9XVVlfYUVvRlRvRDQzU2RWQnEwMm5iNmJNeHpvb0t3aUpzTlMxWEdTSWRCNDBaYzFyb1RmX0t3?oc=5",
+      "source": "SiliconValley.com",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Construction progress at Sunnyvale Middle School - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1NfR0xSOVg2amxKZ0JzeUNoTEtvcTY4WmJYenBNSmhadEhuRF9OTHB3NVFXWjVxZVRKQXFjTlFZUDVSVm1OaUNIRGtxcGxXSzloM0ljRzZYMzN3ano2QzhrM3ZFUEx1bHhrQzdMSk42TW0zVkJjQzMwdXh4aDg1M2VKYjBaVGpOUldxVW44SkREbmtBTnF2Z0NCRW5OeDRaQVIwel9qSlUzdDJkeEZ1Z0NPNWxaR2YzaUVfM3lxM2U?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Caltrain fares, bridge tolls to rise in 2027 - Mountain View Voice",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2M4dFBFeDdjeTg0SENjRjRnYTVodG1Scjd0a0NVcTZhbXRHMWlKVDkxQlQxOGV6MzMySGZHcXZoRHV4QUJkQmFSSXB4b3poQUQ5Qlg4aVBSN1lub3NaaTZfLW9yZExVZ05fM0szTkRjWjNNSElqZzd6YklSWDViVGdRREluS2pVaG5MMENpc2tZa3FhSlRmLWNNWQ?oc=5",
+      "source": "Mountain View Voice",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "🎁 Community Freebies in Sunnyvale — Handy Home & Craft Finds - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVlB6ZkxyUmJXRWZTbmF0OUtBNUV1cDc2WGgxSXIxdFRoZjVDSk9uWXVFNUhPay1hLTlxNVRrMUJnU01pTDFPWkN2NzdkTnlRMzd2MkVYR0VwbzRIYmdGT3B5bHdIeUFFb2YtYzdsYTVKajdBUXpnMmN6MVQyaVRvYTkwOHR4b25ROHZTLXRtdDQwVTQyMHZ2c0JFNmhXTWlIWUV4WkNuM3ZyRzZmVE9ad3J1VlFZNGJ5VjNGVFVMcUJxU2E4S3gtQg?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-28"
+    },
+    {
+      "title": "Cyrus Development snags former Orchard Supply site in San Jose for $4.3M - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHBvYXV6VTRORGE2dmtGRFdWd2V3R2dzdHVCRVVoSTlpcjh0Y3ZGOUF0WmNWdzdVUTFNclNlMDc3R3dfY3JTcjZDM0d2Y1ZmZWxGWTdvWlNpTmk0LTVMSXBfQ2pRTGwxcTFMWEJzYVUzV1BvY3VFcF90eHRIaHBNTURlT2UwT2pwSDBjXzRIWWRoSk1SeGhDNkZNNGp3R1VNZ3VGVw?oc=5",
+      "source": "The Real Deal",
+      "published": "2026-12-24"
+    },
+    {
+      "title": "San Jose, California man paid $530,000 for a 749-square-foot backyard home, becoming part of an unusual ow - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNaVJlMk56VzlUSG04SHlFYU0zTl9zb1VrZUZYNThTN29nTDcyN2UyZTJpOTM5WDVubGpsX0VHQXZ3V0NVMFozZWVRSklMZU9pdXdDN3ZORmY2Wk5JcGdrcXVyWDlwX290WEdpT1VGMFpRRmwwMXBNRkoxMlJKa3BCQTIxYlQtLW0tRnJPT2RtNGRoeUkxVWdSNVVkblZKMDdEbWlWa3VIYzZrNk9OU1hyM0dlUnF6RVlzdXZWOWJ2dmpsdnpkcVNNZ2wwRUdUcG5EY0JDcFBKcVRsUmFWWlJqbVpfV3RZeU8xTjB2Wm8zZGFPYmVEV2FrR3AxTW1ZYjRjZWw0am9xWm8wb3QwWnNPcVpTeG9aTHlnV0VxZ1hTX2dOQTh0UHM0dU93OUZWb0FTZG5FNS13clFvTThxTm9VNFRienA5WktuREUtd3Zhbms2QWl1ZF9KemM3dmg2aE9lTnfSAecCQVVfeXFMUDNfempBaDN0dlJRUER4WjNtTnFRX3ZDSTRMaDVKZGQ4THlLTkFrNDVTeXNoN0JVQWFiYkhVeWNucEltZEFyY1I4Q19Wa3dURTlZQXZqeWVHcGVLd1doN1NTeDZFUHc2dkdJaXZvLW9KT01PUVhRV092NXFwNnY4MDNxTllvdzY4TnUtajRRaFpOWmxRWmp6M1VLOEdWOXhtTktfbDdtbkZ4ejFVU0t6aHpQVlZ6X0RwOWV2OHdJdWI4T29TSHdmQWY0ZlVwT2N6dUJEVkFxZUk5cXRlWEJjZDNJVjc5RzdaTWhKMGJia3hBNFY4S1YyTGtpVzlESHBaMXBaVDBDZkJ5elVlQ0Q0WkUzd1JNaWMxTm9CRS1OVmhYckcxUWFMZnRwdG1WQzA1MHVHOUt0VDhNRFA3dXNyaWJLUlFpUC1KZS1kaUFqVmt6SnBXOG5wMnRlX19NTUdTN1NTdExhNEk?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-24"
+    },
+    {
+      "title": "Mountain View to build 12-court pickleball facility by golf course - San José Spotlight",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWdoamVucFRWN2JhNzZ6LVRjTVFNUTRxWnY4eTZ1a3N2RTR0UUxZcG02U3FsMms5ZXhDbnE5OEthUDk5VzBfanQ3Rmp4Q0NOamhRSlg5eWlIVEFGYW1aMmFDcUtTbkhtclotWWhRdUVxaTRCTGVyTE9waWFvZVpmaGlMWi02V1k3cnRUTk9oRFJYU1ZyeU9UZUJhV0c?oc=5",
+      "source": "San José Spotlight",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Former Orchard Supply site in East San Jose bought by real estate group - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2FsN3E3UldhR21HTnh2eHBmWG5mRmVlT1RiT2VOVVc1UkdBakJ1M0xIbmwyX2w1Z0JFM2ZmRUt4QUpFdXozMUgyOU10R2pUY3JkMXM0VHZSXy1JR3VTeGpfMVFTUm5ObmFyT0poNDliTjBRd1lmYWVaSUt3WVpjd01ZRTc4U3RMemVieDhPdS01NGVZOTBqMVNSeFYzeTlsMC1jSWtVZmwxcVU1VXN1OWlnamFlUzNNUC1LTVJsWXgwZU9XU0FOOWp1ZVRKQjVOaFhpUE1LeTVtNEpVdFpsSnZiY2FmLUVyUGRSdkdmd3lRYmduM0NRcGlfQ1RGWUVFdGpoZENKSjV4eWo1cTJfZXFrSEpkOUZ5dV9rRFN6YVdTaHNkTG9QQ2VUYkZPYjA3YWs2eUlUdVRyWWtyVmlSNEkybDBXRGM2bmI0OA?oc=5",
+      "source": "East Bay Times",
+      "published": "2026-12-22"
+    },
+    {
+      "title": "Former Orchard Supply site in East San Jose bought by real estate group - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXZkOUM4QmxwR1kzYzBXS2Ytc3BsSW9jUEpNUDhOYW1JR04yZ0tmN1lmMWx4aUx1cWpEd1VQUm84Tks3d0YzdFZKUndjLUh3SnBCNk1jZ2hfZnVJVGNJY3FSMjg3eGxiNEZteFN1XzF4N0FZQUdiTm5FZ3o4MC1fWHQ5VEZoX1J6eFlHT3FBMm15SWItQU50NzVPaUZUdWVIVllCdndhZ0NibDRWVDRDZ1Rn?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-22"
+    },
+    {
+      "title": "Construction begins on transformation of former San Jose hardware store into new Sprouts market - The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzRvWHhIcjJwa0xKVVJsUmxKUnNid3ZBNnFsbzFQV09hcGZ3U2tNM09vRjlqbGFsY09nOFV5bmNMa2RqNHYwUXB0YkxER0JhMDFRN3R2VHN5WWdKQlFfWS1HODdCV1pBc0IyaEoxdDJOXzh1TzFSVWpwMGE4ZURmQ3JPWmFKcUxGSnNGbERCYjVSSzFUemdHdUYxWDRNWVJNWmNqc0U2RTBWY1lZSUVZ?oc=5",
+      "source": "The Mercury News",
+      "published": "2026-12-16"
+    }
   ]
 }
